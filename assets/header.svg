@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">Romer Jimenez — Software Developer</title>
+  <desc id="description">Jasynchronous. Exploring LLMs and AI. Building chatbots. A midnight blue profile banner with abstract cyan eye and infinity energy.</desc>
+  <defs>
+    <linearGradient id="surface" x1="18" y1="18" x2="1262" y2="342" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10182A"/>
+      <stop offset=".55" stop-color="#080F20"/>
+      <stop offset="1" stop-color="#10132D"/>
+    </linearGradient>
+    <radialGradient id="blueGlow" cx="0" cy="0" r="1" gradientTransform="translate(1021 181) rotate(90) scale(244 320)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#188DDF" stop-opacity=".25"/>
+      <stop offset=".48" stop-color="#2563EB" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violetGlow" cx="0" cy="0" r="1" gradientTransform="translate(1223 298) rotate(-140) scale(285 230)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8055E8" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#8055E8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="energy" x1="823" y1="226" x2="1200" y2="122" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4361EE" stop-opacity=".3"/>
+      <stop offset=".44" stop-color="#89EEFF"/>
+      <stop offset=".72" stop-color="#6BC6FF"/>
+      <stop offset="1" stop-color="#A183FF" stop-opacity=".4"/>
+    </linearGradient>
+    <linearGradient id="name" x1="72" y1="122" x2="574" y2="163" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#D9EAFF"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="72" y1="285" x2="296" y2="285" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#72DFFF"/>
+      <stop offset="1" stop-color="#7785FA" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#8AB6EB" stroke-opacity=".055"/>
+    </pattern>
+    <clipPath id="frame"><rect x="16.5" y="16.5" width="1247" height="327" rx="27.5"/></clipPath>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="7"/></filter>
+    <filter id="bloom" x="-120%" y="-120%" width="340%" height="340%"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+
+  <rect width="1280" height="360" rx="32" fill="#070B16"/>
+  <g clip-path="url(#frame)">
+    <rect x="16" y="16" width="1248" height="328" rx="28" fill="url(#surface)"/>
+    <rect x="710" y="16" width="554" height="328" fill="url(#grid)"/>
+    <rect x="690" y="16" width="574" height="328" fill="url(#blueGlow)"/>
+    <rect x="740" y="16" width="524" height="328" fill="url(#violetGlow)"/>
+
+    <!-- An abstract infinity field and luminous iris, rather than a character portrait. -->
+    <g stroke="#76BFFA" stroke-opacity=".12">
+      <circle cx="1022" cy="180" r="139"/>
+      <circle cx="1022" cy="180" r="116" stroke-dasharray="2 10"/>
+      <path d="M795 180H1249M1022 29V331" stroke-opacity=".09"/>
+      <path d="M876 67L1168 293M867 286L1177 74" stroke-opacity=".07"/>
+    </g>
+    <path d="M821 181C882 98 951 100 1022 180C1095 262 1162 264 1225 181C1165 99 1095 98 1022 180C951 262 884 263 821 181Z" stroke="url(#energy)" stroke-width="9" opacity=".35" filter="url(#soft)"/>
+    <path d="M821 181C882 98 951 100 1022 180C1095 262 1162 264 1225 181C1165 99 1095 98 1022 180C951 262 884 263 821 181Z" stroke="url(#energy)" stroke-width="1.5"/>
+    <path d="M856 180C905 140 957 122 1022 122C1087 122 1139 140 1188 180C1139 220 1087 238 1022 238C957 238 905 220 856 180Z" fill="#0D2541" fill-opacity=".45" stroke="#8CDFFF" stroke-opacity=".28"/>
+    <ellipse cx="1022" cy="180" rx="42" ry="53" fill="#3AC9FF" fill-opacity=".12"/>
+    <ellipse cx="1022" cy="180" rx="33" ry="43" stroke="#77E6FF" stroke-opacity=".55"/>
+    <ellipse cx="1022" cy="180" rx="23" ry="33" stroke="#B6F2FF" stroke-opacity=".2" stroke-dasharray="1 6"/>
+    <ellipse cx="1022" cy="180" rx="15" ry="27" fill="#0A1328" stroke="#90EAFF" stroke-opacity=".65"/>
+    <path d="M1022 142V218M992 180H1052" stroke="#9CF3FF" stroke-opacity=".36"/>
+    <ellipse cx="1022" cy="180" rx="17" ry="35" fill="#50CBFF" opacity=".58" filter="url(#bloom)"/>
+    <circle cx="1022" cy="180" r="4" fill="#DDFBFF"/>
+    <circle cx="1034" cy="160" r="3" fill="white" fill-opacity=".86"/>
+
+    <g fill="#A3DFFF">
+      <circle cx="858" cy="82" r="2" fill-opacity=".52"/>
+      <circle cx="1182" cy="98" r="1.5" fill-opacity=".65"/>
+      <circle cx="1212" cy="274" r="2" fill-opacity=".4"/>
+      <circle cx="869" cy="280" r="1.5" fill-opacity=".7"/>
+    </g>
+    <path d="M821 77H838M829.5 68.5V85.5M1185 286H1200M1192.5 278.5V293.5" stroke="#79D4FF" stroke-opacity=".28" stroke-linecap="round"/>
+
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+      <rect x="72" y="70" width="5" height="17" rx="2.5" fill="#7FDFFF"/>
+      <text x="91" y="84" fill="#91BEDD" font-size="13" font-weight="600" letter-spacing="3.8">JASYNCHRONOUS</text>
+      <text x="68" y="160" fill="url(#name)" font-size="60" font-weight="700" letter-spacing="-2.4">Romer Jimenez</text>
+      <text x="72" y="209" fill="#E0ECFA" font-size="25" font-weight="500" letter-spacing="-.4">Software Developer</text>
+      <text x="72" y="250" fill="#95ABC6" font-size="18" letter-spacing=".1">Exploring LLMs &amp; AI. Building chatbots.</text>
+    </g>
+    <rect x="72" y="282" width="224" height="1.5" rx=".75" fill="url(#accent)"/>
+    <rect x="16" y="16" width="1248" height="1" fill="#A5C8FF" fill-opacity=".08"/>
+  </g>
+  <rect x="16.5" y="16.5" width="1247" height="327" rx="27.5" stroke="#283951" stroke-opacity=".72"/>
+</svg>

@@ -1,0 +1,17 @@
+Third-party visual assets
+
+gojo.gif
+  Source: https://tenor.com/view/gojo-eyes-satoru-jujutsu-kaisen-gif-20206476
+  Media: https://media1.tenor.com/m/zqGE5MNd0HUAAAAC/gojo-eyes.gif
+  Gojo Satoru / Jujutsu Kaisen animation. Rights remain with the original owners.
+
+quickdraw.png, pull-shark.png, yolo.png
+  Official GitHub achievement artwork, copied from the corresponding earned
+  achievements on https://github.com/Jasynchronous?tab=achievements
+  Sources:
+  https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png
+  https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png
+  https://github.githubassets.com/assets/yolo-default-be0bbff04951.png
+
+These third-party visual assets are not covered by the repository's MIT license.
+The custom header SVG and README are original profile content.
