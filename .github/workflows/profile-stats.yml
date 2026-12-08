@@ -9,6 +9,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/profile-stats.yml'
+      - 'scripts/public-stats.mjs'
 
 permissions:
   contents: write
@@ -28,19 +29,6 @@ jobs:
           ref: main
           fetch-depth: 1
 
-      - name: Generate animated public profile cards
-        uses: vn7n24fzkq/github-profile-summary-cards@a83c680336e7701aa6bb43c3928b4d3e21169e96
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          USERNAME: Jasynchronous
-          NAME: Romer Jimenez
-          THEME: github_dark
-          TIME_ZONE: Asia/Singapore
-          ANIMATION: load
-          DURATION: '2'
-          AUTO_PUSH: false
-
       - name: Generate contribution streak card
         uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1
         with:
@@ -48,18 +36,20 @@ jobs:
           path: assets/stats/streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Generate public activity, overview, languages, and coding rhythm
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/public-stats.mjs
+
       - name: Collect and validate cards
         run: |
           set -euo pipefail
           mkdir -p assets/stats
-          cp profile-summary-card-output/github_dark/0-profile-details.svg assets/stats/activity.svg
-          cp profile-summary-card-output/github_dark/1-repos-per-language.svg assets/stats/languages.svg
-          cp profile-summary-card-output/github_dark/3-stats.svg assets/stats/overview.svg
-          cp profile-summary-card-output/github_dark/4-productive-time.svg assets/stats/coding-rhythm.svg
           python3 - <<'PY'
           from pathlib import Path
           import xml.etree.ElementTree as ET
-          for path in Path('assets/stats').glob('*.svg'):
+          for name in ('activity', 'overview', 'languages', 'coding-rhythm', 'streak'):
+              path = Path('assets/stats') / f'{name}.svg'
               content = path.read_text()
               root = ET.fromstring(content)
               if root.tag != '{http://www.w3.org/2000/svg}svg':
