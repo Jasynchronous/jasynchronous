@@ -21,7 +21,7 @@ function shell(title, description, width, height, content) {
   <title id="title">${xml(title)}</title><desc id="description">${xml(description)}</desc>
   <defs><linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10182A"/><stop offset="1" stop-color="#080F20"/></linearGradient><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#30A9BF" stop-opacity=".28"/><stop offset="1" stop-color="#30A9BF" stop-opacity="0"/></linearGradient></defs>
   <rect x="1" y="1" width="${width - 2}" height="${height - 2}" rx="20" fill="url(#surface)" stroke="#20324A"/>
-  <style>@keyframes reveal{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}.motion{animation:reveal .7s ease-out both}@media(prefers-reduced-motion:reduce){.motion{animation:none}}</style>
+  <style>@keyframes reveal{from{transform:translateY(2px)}to{transform:translateY(0)}}.motion{animation:reveal .7s ease-out}@media(prefers-reduced-motion:reduce){.motion{animation:none}}</style>
   <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" class="motion">${content}</g>
 </svg>\n`;
 }
@@ -201,7 +201,7 @@ function overviewSvg(user, repos, calendar) {
     [calendar.totalContributions, 'CONTRIBUTIONS', 'GitHub profile calendar'],
     [activeDays, 'ACTIVE DAYS', 'Days with a contribution'],
   ];
-  let content = `<text x="34" y="42" fill="#89EEFF" font-size="12" font-weight="700" letter-spacing="2">PUBLIC PROFILE / LIVE DATA</text><text x="34" y="78" fill="#F1F7FF" font-size="27" font-weight="650">Building, one commit at a time.</text><text x="34" y="104" fill="#9CB1CC" font-size="13">${xml(LOGIN)} · ${xml(dayLabel(calendar.days[0].date))} – ${xml(dayLabel(calendar.days.at(-1).date))}</text>`;
+  let content = `<text x="34" y="42" fill="#89EEFF" font-size="12" font-weight="700" letter-spacing="2">PUBLIC PROFILE / DAILY SNAPSHOT</text><text x="34" y="78" fill="#F1F7FF" font-size="27" font-weight="650">Building, one commit at a time.</text><text x="34" y="104" fill="#9CB1CC" font-size="13">${xml(LOGIN)} · ${xml(dayLabel(calendar.days[0].date))} – ${xml(dayLabel(calendar.days.at(-1).date))}</text>`;
   metrics.forEach(([value, label, detail], index) => {
     const tileWidth = index < 3 ? 268 : 410;
     const x = index < 3 ? 34 + index * 284 : 34 + (index - 3) * 426;

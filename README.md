@@ -7,6 +7,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Jasynchronous"><img src="https://komarev.com/ghpvc/?username=Jasynchronous&amp;label=Profile+views&amp;color=4c8eda&amp;style=flat-square" alt="Profile views — approximate image hits" /></a>
+  &nbsp;
+  <a href="https://github.com/Jasynchronous/jasynchronous/actions/workflows/profile-stats.yml"><img src="https://github.com/Jasynchronous/jasynchronous/actions/workflows/profile-stats.yml/badge.svg" alt="Daily profile statistics refresh" /></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/Jasynchronous?tab=repositories">Explore my projects</a>
   &nbsp; / &nbsp;
   <a href="https://e-return-vercel.vercel.app">Try E-Return</a>
@@ -35,6 +41,39 @@ I learn by building: from student tools and web dashboards to AI features that r
   <br />
   <sub>A little Gojo energy for the learning arc.</sub>
 </p>
+
+## GitHub in motion
+
+<p align="center">
+  <img src="assets/stats/activity.svg" width="100%" alt="Romer Jimenez's GitHub contribution activity over the past year" />
+</p>
+
+<p align="center">
+  <img src="assets/stats/overview.svg" width="100%" alt="Public GitHub overview: repositories, stars, followers, contributions, and active days" />
+</p>
+
+<p align="center">
+  <img src="assets/stats/streak.svg" width="400" alt="GitHub contribution streak: total contributions, current streak, and longest streak" />
+</p>
+
+<p align="center">
+  <img src="assets/stats/languages.svg" width="400" alt="Language distribution across public repositories" />
+  <img src="assets/stats/coding-rhythm.svg" width="400" alt="Recent public commit activity by hour in Singapore time" />
+</p>
+
+<p align="center">
+  <sub>Refreshed daily · Public GitHub activity · Asia/Singapore time · <a href="STATS.md">How these numbers work</a></sub>
+</p>
+
+## AI lab
+
+<p align="center">
+  <img src="assets/ai-focus.svg" width="100%" alt="AI exploration: learning LLMs, building chatbots, and experimenting with browser AI using Transformers.js" />
+</p>
+
+Exploring browser-based AI and local language models through practical apps like **[E-Return](https://e-return-vercel.vercel.app)**. Its Vi assistant helps with campus lost-and-found reports, locations, and return guidance, with optional on-device text generation using Transformers.js and ONNX Runtime.
+
+**Currently exploring** &nbsp; `LLMs` `Conversational AI` `Transformers.js` `ONNX Runtime` `On-device inference`
 
 ## My toolkit
 
